@@ -30,10 +30,14 @@ namespace Advanced_C_01
             //Console.WriteLine($"x = {x}, y ={y}");
             #endregion
             #region Q5
-            int x = 20, y = 50;
-            Console.WriteLine(FindMax(x,y));
-            Console.WriteLine(FindMax("Ahmed", "Omar"));
-            Console.WriteLine(FindMax("Ahmed", "ziad"));
+            //int x = 20, y = 50;
+            //Console.WriteLine(FindMax(x,y));
+            //Console.WriteLine(FindMax("Ahmed", "Omar"));
+            //Console.WriteLine(FindMax("Ahmed", "ziad"));
+            #endregion
+            #region Q6
+
+
             #endregion
         }
 
@@ -52,6 +56,43 @@ namespace Advanced_C_01
             }
             return y;
         }
+        #region Q7
+        //'struct' constraint is way to say this Generic method or class will only take value types like int, double, struct, short
+        public static void FindMaxstruct<T>(T x, T y) where T : struct
+        {
+            Console.WriteLine("only takes value type");
+
+        }
+        #endregion
+        #region Q8
+        //'class' constraint means this Generic will only take a reference types
+        public static void FindMaxClass<T>(T x, T y) where T : class
+        {
+            Console.WriteLine("only takes reference type");
+        }
+        #endregion
+        #region Q9
+        //'new()' constraint means this Generic will allow the creation of new T() inside this Generic, the type will have parameterless constructor
+        public static T FindMaxNew<T>(T x, T y) where T :new()
+        {
+            return new T();
+        }
+        #endregion
+        #region Q10
+        // interface constraint: means T must implement interface
+        public static T FindMaxInterface<T>(T x, T y) where T : IComparable<T>
+        {
+            return x.CompareTo(y) > 0 ? x : y;
+        }
+        #endregion
+        #region Q11
+        // base class constraint: T must inherite from class
+        public static void FindNamebaseClass<T>(T x, T y) where T : Container<T>
+        {
+            Console.WriteLine(x.Name);
+            
+        }
+        #endregion
     }
 
     #region Q1
