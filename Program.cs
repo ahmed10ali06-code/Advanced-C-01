@@ -4,12 +4,19 @@
     {
         static void Main(string[] args)
         {
-            Container<int> container = new Container<int>();
-            container.Add(5);
-            container.Add(78);
-            container.Add(6);
-            container.Add(2);
-            container.Add(4);
+            //Container<int> container = new Container<int>();
+            //container.Add(5);
+            //container.Add(78);
+            //container.Add(6);
+            //container.Add(2);
+            //container.Add(4);
+            Pair<string, int> pair1 = new Pair<string, int>("Ahmed", 20);
+            Pair<int, string> pair2 = new Pair<int, string>(30, "Omar");
+            Pair<Pair<int, string>, int> pair3 = new Pair<Pair<int, string>, int>(new Pair<int, string>(50, "Amr"), 60);
+            pair1.print();
+            pair2.print();
+            pair3.print();
+
         }
     }
 
