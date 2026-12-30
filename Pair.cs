@@ -6,7 +6,7 @@ namespace Advanced_C_01
 {
     internal class Pair<TKey,TValue>
     {
-
+        // multiple type parameters it's a generic class has more than one placeholder type in the case has two (TKey,TValue).
         public TKey key { get; set; }
         public TValue Value { get; set; }
         public Pair(TKey key, TValue value)
