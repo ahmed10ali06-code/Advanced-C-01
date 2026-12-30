@@ -4,18 +4,36 @@
     {
         static void Main(string[] args)
         {
+            #region Q1-3
+
             //Container<int> container = new Container<int>();
             //container.Add(5);
             //container.Add(78);
             //container.Add(6);
             //container.Add(2);
             //container.Add(4);
-            Pair<string, int> pair1 = new Pair<string, int>("Ahmed", 20);
-            Pair<int, string> pair2 = new Pair<int, string>(30, "Omar");
-            Pair<Pair<int, string>, int> pair3 = new Pair<Pair<int, string>, int>(new Pair<int, string>(50, "Amr"), 60);
-            pair1.print();
-            pair2.print();
-            pair3.print();
+            //Pair<string, int> pair1 = new Pair<string, int>("Ahmed", 20);
+            //Pair<int, string> pair2 = new Pair<int, string>(30, "Omar");
+            //Pair<Pair<int, string>, int> pair3 = new Pair<Pair<int, string>, int>(new Pair<int, string>(50, "Amr"), 60);
+            //pair1.print();
+            //pair2.print();
+            //pair3.print();
+            #endregion
+            #region Q4
+            //Generic method is a method that takes T type parametar and then replace it with the actual type when it called
+            int x = 10, y = 20;
+            Console.WriteLine($"x = {x}, y ={y}");
+            Swap(ref x,ref y);
+
+            Console.WriteLine($"x = {x}, y ={y}");
+            #endregion
+        }
+
+        public static void Swap<T>(ref T x,ref  T y)
+        {
+            T temp = x;
+            x = y;
+            y = temp;
 
         }
     }
