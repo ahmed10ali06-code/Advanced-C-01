@@ -1,4 +1,6 @@
-﻿namespace Advanced_C_01
+﻿using System.Numerics;
+
+namespace Advanced_C_01
 {
     internal class Program
     {
@@ -21,11 +23,17 @@
             #endregion
             #region Q4
             //Generic method is a method that takes T type parametar and then replace it with the actual type when it called
-            int x = 10, y = 20;
-            Console.WriteLine($"x = {x}, y ={y}");
-            Swap(ref x,ref y);
+            //int x = 10, y = 20;
+            //Console.WriteLine($"x = {x}, y ={y}");
+            //Swap(ref x,ref y);
 
-            Console.WriteLine($"x = {x}, y ={y}");
+            //Console.WriteLine($"x = {x}, y ={y}");
+            #endregion
+            #region Q5
+            int x = 20, y = 50;
+            Console.WriteLine(FindMax(x,y));
+            Console.WriteLine(FindMax("Ahmed", "Omar"));
+            Console.WriteLine(FindMax("Ahmed", "ziad"));
             #endregion
         }
 
@@ -35,6 +43,14 @@
             x = y;
             y = temp;
 
+        }
+        public static T FindMax<T>(T x, T y) where T : IComparable<T>
+        {
+            if(x.CompareTo(y) >0)
+            {
+                return x;
+            }
+            return y;
         }
     }
 
