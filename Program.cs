@@ -35,9 +35,26 @@ namespace Advanced_C_01
             //Console.WriteLine(FindMax("Ahmed", "Omar"));
             //Console.WriteLine(FindMax("Ahmed", "ziad"));
             #endregion
-            #region Q6
-
-
+            #region Q13
+            SafeList<int> safe = new SafeList<int>();
+            SafeList<string> safe1 = new SafeList<string>();
+            safe.Add(5);
+            safe.Add(4);
+            safe.Add(64);
+            safe.Add(23);
+            safe.Add(12);
+            Console.WriteLine(safe.Get(5));
+            Console.WriteLine(safe.Get(-5));
+            Console.WriteLine(safe.Get(10));
+            Console.WriteLine(safe.Get(2));
+            Console.WriteLine("------------------");
+            safe1.Add("Ahmed");
+            safe1.Add("Omer");
+            safe1.Add("Ali");
+            Console.WriteLine(safe1.Get(2));
+            Console.WriteLine(safe1.Get(3));
+            Console.WriteLine(safe1.Get(0));
+            Console.WriteLine(safe1.Get(-5));
             #endregion
         }
 
