@@ -104,6 +104,13 @@ namespace Advanced_C_01
         }
 
         #endregion
+        #region Q13
+        //default Keyword gives the default value to T
+        //if int or double set it to 1
+        //string or class set it to Null
+        //bool set it false
+
+        #endregion
     }
 
     #region Q1
