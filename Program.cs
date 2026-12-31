@@ -62,6 +62,11 @@ namespace Advanced_C_01
             //and add another counter but we used string itt will start count from 0 not 5
             //you will have 2 separate counters
             #endregion
+            #region Q19
+            //generic class can inherit from another class by passing its own type parametar to the parent if the child is generic also
+            //but if the child isn't gereic it pass it's own type
+            //and When overriding a generic method the override must also be generic
+            #endregion
         }
 
         public static void Swap<T>(ref T x,ref  T y)
