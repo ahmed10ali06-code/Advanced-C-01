@@ -93,6 +93,17 @@ namespace Advanced_C_01
             
         }
         #endregion
+        #region Q12
+        public static T FindMaxMix<T>(T x, T y) where T : Container<T>, IComparable<T> , new()
+        {
+            if (x.CompareTo(y) > 0)
+            {
+                return new T();
+            }
+            else return x.Name;
+        }
+
+        #endregion
     }
 
     #region Q1
