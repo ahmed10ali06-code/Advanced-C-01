@@ -11,5 +11,11 @@ namespace Advanced_C_01
         public void Add(T item);
         public void Delete(int id);
 
+
+
+
+
+
+
     }
 }
