@@ -56,6 +56,12 @@ namespace Advanced_C_01
             Console.WriteLine(safe1.Get(0));
             Console.WriteLine(safe1.Get(-5));
             #endregion
+            #region Q18
+            //static members have the same behavior but it will separate each type and deal with them individually
+            //if we have static counter and we count with int to 5
+            //and add another counter but we used string itt will start count from 0 not 5
+            //you will have 2 separate counters
+            #endregion
         }
 
         public static void Swap<T>(ref T x,ref  T y)
